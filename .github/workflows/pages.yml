@@ -32,6 +32,10 @@ jobs:
       - name: Test what the pages claim (no network)
         run: python3 -m pytest tests -q
       - name: Build every story (a failed fetch fails the build)
+        env:
+          # api.github.com directory listing: unauthenticated runner IPs hit the
+          # 60/hour limit (#35). data_sources.py sends this to api.github.com only.
+          GITHUB_TOKEN: ${{ github.token }}
         run: python3 build.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
