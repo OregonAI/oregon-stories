@@ -8,10 +8,15 @@ is this page's rule: NEVER sum across extraction statuses — the overlap betwee
 items and stated totals differs per status, so any cross-status figure shown here
 is labeled nominal and broken out per status beside it. Every parse is machine
 work (human_reviewed: false on all rows); the verbatim source line rides with each
-row, and MISMATCH rows exist because the arithmetic check works.
+row. (The export's MISMATCH rows all sit in bills with no Enrolled document, so none
+is charted here; the per-status panel lists a status only when a charted row has it.)
 
-Only rows whose bill has an Enrolled document (bill_enrolled is true; a missing field
-counts as not enrolled) are charted; the page states how many were left out and why.
+Only rows that are BOTH in a bill with an Enrolled document (bill_enrolled is true; a
+missing field counts as not enrolled) AND of section_kind "appropriation" (a missing
+or different kind is not charted) are charted. The page states, as separate figures,
+what was left out: (a) rows of bills with no Enrolled document, whatever their kind;
+(b) rows of enrolled bills that are not appropriations, by kind. A row that is both
+is counted in (a) only, so the figures do not double count.
 An Enrolled document means the bill passed both chambers, not that it was signed.
 """
 from __future__ import annotations
@@ -42,27 +47,42 @@ def _money(n: float) -> str:
     return f"${n:,.0f}"
 
 
-def split_enrolled(rows: list[dict]) -> tuple[list[dict], list[dict]]:
-    """(charted, left_out): charted keeps only rows whose bill_enrolled is exactly True."""
-    kept = [r for r in rows if r.get("bill_enrolled") is True]
-    return kept, [r for r in rows if r.get("bill_enrolled") is not True]
+def split_rows(rows: list[dict]) -> tuple[list[dict], list[dict], list[dict]]:
+    """(charted, not_enrolled, other_kind). Disjoint and exhaustive.
+    not_enrolled: bill_enrolled is not exactly True (any kind). other_kind: enrolled
+    but section_kind is not exactly "appropriation". charted: both conditions met."""
+    not_enrolled = [r for r in rows if r.get("bill_enrolled") is not True]
+    enrolled = [r for r in rows if r.get("bill_enrolled") is True]
+    kept = [r for r in enrolled if r.get("section_kind") == "appropriation"]
+    other = [r for r in enrolled if r.get("section_kind") != "appropriation"]
+    return kept, not_enrolled, other
 
 
 def _recipient(r: dict) -> str:
-    return r["appropriated_to"] or "not stated in the export"
+    """The export's appropriated_to; where null, the export's own reason, else a
+    statement that puts the gap on the corpus's reading, not on the bill."""
+    return (r["appropriated_to"] or r.get("appropriated_to_reason")
+            or "no recipient read by the corpus")
+
+
+def _nominal(rows: list[dict]) -> int:
+    return sum(r["amount_usd"] for r in rows if r["amount_usd"] is not None)
 
 
 def build() -> tuple[str, str, str]:
     d = json.loads(fetch(f"{RAW}/oregon-budget/main/_meta/line-items.json",
                          "oregon-budget line-items export (generated)"))
-    # Only rows whose bill has an Enrolled document are charted. A row without
-    # bill_enrolled == True (false OR field missing) is never shown as appropriated.
-    items, left_out = split_enrolled(d["items"])
+    # Only appropriation rows of bills with an Enrolled document are charted. A row
+    # without bill_enrolled == True (false OR missing) or without section_kind ==
+    # "appropriation" is never shown as appropriated.
+    all_rows = d["items"]
+    items, not_enrolled, other_kind = split_rows(all_rows)
+    n_all = len(all_rows)
+    n_all_bills = len({r["bill_id"] for r in all_rows})
     n_items = len(items)
     n_bills = len({r["bill_id"] for r in items})
     note = d["note"]
-    n_left = len(left_out)
-    left_sum = sum(r["amount_usd"] for r in left_out if r["amount_usd"] is not None)
+    n_unreviewed = sum(1 for r in items if r.get("human_reviewed") is False)
 
     # ---- per-session counts (counts are safe to aggregate; sums are not) ----
     per_session = Counter(r["session"] for r in items)
@@ -213,32 +233,65 @@ document.querySelectorAll('[data-h]').forEach(function(el){
     lede = (
         f"When an Oregon budget bill says “$6,000,000 to the City of Eugene for "
         f"water and sewer infrastructure improvements along Crow Road”, that is a "
-        f"line item: a named recipient and a stated amount, in the bill's own "
-        f"words. The corpus extracted <b>{n_items:,} of them across {n_bills} "
-        f"bills and {n_sessions} sessions</b> ({html.escape(first_s)} through "
+        f"line item: a stated amount and a purpose, in the bill's own "
+        f"words. The corpus extracted <b>{n_all:,} line "
+        f"items from {n_all_bills} bills</b>; this page charts the <b>{n_items:,}</b> "
+        f"that are appropriations in bills with an Enrolled document, <b>across "
+        f"{n_bills} bills and {n_sessions} sessions</b> ({html.escape(first_s)} through "
         f"{html.escape(last_s)}) — from {per_session[first_s]} items in "
         f"{html.escape(first_s)} to {per_session[max_session]} in "
         f"{html.escape(max_session)}. Machine-parsed amounts total "
         f"{_money(nominal_sum)} — a <b>nominal sum across extraction statuses, "
         f"shown separately below</b>, because the export's own rule is that "
         f"cross-status sums double-count. Every parse is machine work "
-        f"(<b>human_reviewed: false on all {n_items:,} rows</b>); the verbatim "
+        f"(<b>human_reviewed: false on "
+        f"{'all' if n_unreviewed == n_items else f'{n_unreviewed:,} of'} "
+        f"{n_items:,} rows</b>); the verbatim "
         f"source line rides with each row.")
 
-    if n_left:
-        left_out_p = (
-            f"<p><b>Left out of this page.</b> {n_left:,} line item"
-            f"{'' if n_left == 1 else 's'} (nominal total of machine-parsed "
-            f"amounts ${left_sum:,}) are not charted, because they come from bills "
-            f"with no Enrolled document in the legislature mirror. An Enrolled "
-            f"document means a bill passed both chambers, not that it was signed. "
-            f"This page charts only line items from bills that have one.</p>")
+    def _items(n):
+        return f"{n:,} line item{'' if n == 1 else 's'}"
+
+    if not_enrolled or other_kind:
+        parts = ["<p><b>Left out of this page.</b> Two separate groups; a row is "
+                 "counted in only one, the first that applies.</p>"]
+        if not_enrolled:
+            parts.append(
+                f"<p>(a) {_items(len(not_enrolled))} (nominal total of "
+                f"machine-parsed amounts ${_nominal(not_enrolled):,}) come from bills "
+                f"with no Enrolled document in the legislature mirror, whatever their "
+                f"section kind. An Enrolled document means a bill passed both "
+                f"chambers, not that it was signed.</p>")
+        if other_kind:
+            by_kind = defaultdict(list)
+            for r in other_kind:
+                by_kind[r.get("section_kind")].append(r)
+            lis = []
+            for k in sorted(by_kind, key=lambda k: (k is None, str(k))):
+                rs = by_kind[k]
+                if k is None:
+                    lis.append(f"<li>no section_kind in the export: {_items(len(rs))}, "
+                               f"nominal ${_nominal(rs):,}.</li>")
+                    continue
+                reasons = sorted({r.get("appropriated_to_reason") for r in rs
+                                  if r.get("appropriated_to_reason")})
+                gloss = (" The export's own words for this kind: "
+                         + "; ".join(f"“{html.escape(x)}”" for x in reasons)
+                         if reasons else "")
+                lis.append(f"<li>section_kind {html.escape(str(k))}: {_items(len(rs))}, "
+                           f"nominal ${_nominal(rs):,}.{gloss}</li>")
+            parts.append(
+                f"<p>(b) {_items(len(other_kind))} (nominal total of machine-parsed "
+                f"amounts ${_nominal(other_kind):,}) are in bills with an Enrolled "
+                f"document but are not appropriations, by the export's own "
+                f"section_kind:</p><ul>{''.join(lis)}</ul>")
+        left_out_p = "".join(parts)
     else:
         left_out_p = (
             "<p><b>Left out of this page.</b> No line items were left out: every "
-            "row in the export comes from a bill with an Enrolled document. An "
-            "Enrolled document means a bill passed both chambers, not that it was "
-            "signed.</p>")
+            "row in the export is an appropriation in a bill with an Enrolled "
+            "document. An Enrolled document means a bill passed both chambers, not "
+            "that it was signed.</p>")
     caveats = left_out_p + (
         f"<p><b>The export's own note, carried verbatim:</b> "
         f"{html.escape(note)}</p>"
@@ -246,10 +299,11 @@ document.querySelectorAll('[data-h]').forEach(function(el){
         f"counts, never dollar aggregations. The {_money(nominal_sum)} headline "
         f"is the nominal sum of machine-parsed amounts across statuses, with the "
         f"per-status count/sum breakdown in its own panel — quote those, not the "
-        f"headline. Recipient names live inside the free-text purpose field; this "
-        f"page deliberately does <b>not</b> extract entities from it (that would "
-        f"risk fabricating recipients), so the largest-items table shows the "
-        f"purpose verbatim and links each row to its source bill. {n_null} row(s) "
+        f"headline. The recipient column of the largest-items table is the "
+        f"export's own machine-read <code>appropriated_to</code> field "
+        f"(human_reviewed: false); this page extracts no names from the purpose "
+        f"text, and where the export gives no recipient it prints the export's "
+        f"reason. The purpose is shown verbatim and each row links to its source bill. {n_null} row(s) "
         f"carry no machine-parsable amount and are absent from the distribution "
         f"and the nominal sum"
         + (f"; {n_zero_or_neg} parsed amount(s) at or below $0 are outside the "
@@ -258,8 +312,8 @@ document.querySelectorAll('[data-h]').forEach(function(el){
           "necessarily every session the Legislature held.</p>")
 
     body = (
-        f'<div class="panel"><h2 style="font-size:14px;margin:0 0 8px">Named line '
-        f'items per session</h2>{svg1}</div>'
+        f'<div class="panel"><h2 style="font-size:14px;margin:0 0 8px">Appropriation '
+        f'line items per session</h2>{svg1}</div>'
         f'<div class="panel"><h2 style="font-size:14px;margin:0 0 8px">How big is '
         f'a line item? Parsed amounts on a log scale '
         f'({len(amounts):,} of {n_items:,} rows)</h2>{svg2}</div>'
@@ -270,12 +324,12 @@ document.querySelectorAll('[data-h]').forEach(function(el){
         f'{top_table}</div>')
 
     page = viz.chart_page(
-        title=f"{n_items:,} times Oregon's budget bills named a recipient and an "
-              f"amount, line by line",
+        title=f"{n_items:,} appropriation line items in Oregon's budget bills, "
+              f"line by line",
         eyebrow="oregon-stories · from the oregon-budget corpus",
         lede_html=lede, body_html=body, caveats_html=caveats,
         sources=sources_for_footer(),
         generated=__import__("datetime").date.today().isoformat(), script=script)
-    claim = (f"{n_items:,} legislature-named line items across {n_sessions} "
+    claim = (f"{n_items:,} appropriation line items across {n_sessions} "
              f"sessions — {_money(nominal_sum)} nominal, none human-reviewed")
     return SLUG, claim, page
