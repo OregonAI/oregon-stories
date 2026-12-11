@@ -63,8 +63,20 @@ stories:
     priorities — interpretive framing that gets operator triage before (re)publication,
     same risk class as the policy-repo governor-priorities chart it parallels.
 
-- {id: named_earmarks, status: published, kind: local,
-   title: "The Legislature's named line items", corpora: [oregon-budget]}
+- id: named_earmarks
+  status: published
+  kind: local
+  title: "The Legislature's named line items"
+  corpora: [oregon-budget]
+  note: >-
+    Source: oregon-budget _meta/line-items.json. Charts only rows whose section_kind
+    is appropriation AND whose bill has an Enrolled document (bill_enrolled true; a
+    missing field counts as not enrolled, a missing or different kind is not charted).
+    The page states, as two separate non-overlapping figures, how many items and what
+    nominal total were left out because the bill has no Enrolled document, and because
+    the section is not an appropriation (amends, adjustment, limitation), and that an
+    Enrolled document means a bill passed both chambers, not that it was signed
+    (oregon-stories#37).
 - {id: vendor_concentration, status: published, kind: local,
    title: "Vendor concentration", corpora: [oregon-budget]}
 - {id: audits_kpm, status: published, kind: local,
