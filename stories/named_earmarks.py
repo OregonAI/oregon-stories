@@ -9,6 +9,10 @@ items and stated totals differs per status, so any cross-status figure shown her
 is labeled nominal and broken out per status beside it. Every parse is machine
 work (human_reviewed: false on all rows); the verbatim source line rides with each
 row, and MISMATCH rows exist because the arithmetic check works.
+
+Only rows whose bill has an Enrolled document (bill_enrolled is true; a missing field
+counts as not enrolled) are charted; the page states how many were left out and why.
+An Enrolled document means the bill passed both chambers, not that it was signed.
 """
 from __future__ import annotations
 
@@ -38,13 +42,27 @@ def _money(n: float) -> str:
     return f"${n:,.0f}"
 
 
+def split_enrolled(rows: list[dict]) -> tuple[list[dict], list[dict]]:
+    """(charted, left_out): charted keeps only rows whose bill_enrolled is exactly True."""
+    kept = [r for r in rows if r.get("bill_enrolled") is True]
+    return kept, [r for r in rows if r.get("bill_enrolled") is not True]
+
+
+def _recipient(r: dict) -> str:
+    return r["appropriated_to"] or "not stated in the export"
+
+
 def build() -> tuple[str, str, str]:
     d = json.loads(fetch(f"{RAW}/oregon-budget/main/_meta/line-items.json",
                          "oregon-budget line-items export (generated)"))
-    items = d["items"]
-    n_items = d["n_items"]
-    n_bills = d["n_bills_with_items"]
+    # Only rows whose bill has an Enrolled document are charted. A row without
+    # bill_enrolled == True (false OR field missing) is never shown as appropriated.
+    items, left_out = split_enrolled(d["items"])
+    n_items = len(items)
+    n_bills = len({r["bill_id"] for r in items})
     note = d["note"]
+    n_left = len(left_out)
+    left_sum = sum(r["amount_usd"] for r in left_out if r["amount_usd"] is not None)
 
     # ---- per-session counts (counts are safe to aggregate; sums are not) ----
     per_session = Counter(r["session"] for r in items)
@@ -165,7 +183,7 @@ def build() -> tuple[str, str, str]:
         clamped = purpose if len(purpose) <= 90 else purpose[:90] + "…"
         tr.append(
             f"<tr><td class='num'>{html.escape(r['session'])}</td>"
-            f"<td>{html.escape(r['appropriated_to'])}</td>"
+            f"<td>{html.escape(_recipient(r))}</td>"
             f"<td class='num'>${r['amount_usd']:,}</td>"
             f"<td>{html.escape(clamped)}</td>"
             f"<td><a href='{html.escape(BILL_URL.format(bill))}'>"
@@ -207,7 +225,21 @@ document.querySelectorAll('[data-h]').forEach(function(el){
         f"(<b>human_reviewed: false on all {n_items:,} rows</b>); the verbatim "
         f"source line rides with each row.")
 
-    caveats = (
+    if n_left:
+        left_out_p = (
+            f"<p><b>Left out of this page.</b> {n_left:,} line item"
+            f"{'' if n_left == 1 else 's'} (nominal total of machine-parsed "
+            f"amounts ${left_sum:,}) are not charted, because they come from bills "
+            f"with no Enrolled document in the legislature mirror. An Enrolled "
+            f"document means a bill passed both chambers, not that it was signed. "
+            f"This page charts only line items from bills that have one.</p>")
+    else:
+        left_out_p = (
+            "<p><b>Left out of this page.</b> No line items were left out: every "
+            "row in the export comes from a bill with an Enrolled document. An "
+            "Enrolled document means a bill passed both chambers, not that it was "
+            "signed.</p>")
+    caveats = left_out_p + (
         f"<p><b>The export's own note, carried verbatim:</b> "
         f"{html.escape(note)}</p>"
         f"<p><b>What this page did and did not do.</b> Counts per session are "
