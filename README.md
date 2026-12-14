@@ -58,6 +58,7 @@ repo's own Pages site). Each port is one small PR; the first to follow this reci
 | chart | page shipped | gzip | build-time input fetched |
 |---|---|---|---|
 | statute-operationalization | 105 KB (ERF's copy: 101 KB) | 20 KB | graph.json 33.5 MB, ors.yml 5.8 MB, agencies.yml 0.15 MB |
+| bill-statute-citations | 17 KB (the corpus's copy: 17 KB) | 5 KB | measures.yml 1.5 MB |
 
 The shipped page is what a reader downloads; the build-time input is paid once per
 build, not per reader. #2 asks for a payload-size guideline; none is enforced yet.

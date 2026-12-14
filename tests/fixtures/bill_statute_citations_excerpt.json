@@ -1,0 +1,1733 @@
+{
+ "source": "oregon-legislature _meta/catalog/measures.yml (whole sessions, as committed on main 2026-12-13)",
+ "page_source": "oregon-legislature viz/bill-statute-citations.html, DATA blob on main",
+ "catalog": {
+  "2022R1": {
+   "measures": {
+    "measure-2022r1-hb4002": {
+     "path": "measures/2022R1/measure-2022r1-hb4002.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 27215,
+     "candidate_ors_bill_text": 81,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4005": {
+     "path": "measures/2022R1/measure-2022r1-hb4005.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 99216,
+     "candidate_ors_bill_text": 141,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4007": {
+     "path": "measures/2022R1/measure-2022r1-hb4007.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 1272,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4010": {
+     "path": "measures/2022R1/measure-2022r1-hb4010.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 5669,
+     "candidate_ors_bill_text": 1,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4011": {
+     "path": "measures/2022R1/measure-2022r1-hb4011.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 12927,
+     "candidate_ors_bill_text": 7,
+     "candidate_ors_relating_to_full": 1
+    },
+    "measure-2022r1-hb4013": {
+     "path": "measures/2022R1/measure-2022r1-hb4013.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 12753,
+     "candidate_ors_bill_text": 10,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4026": {
+     "path": "measures/2022R1/measure-2022r1-hb4026.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 14512,
+     "candidate_ors_bill_text": 7,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4036": {
+     "path": "measures/2022R1/measure-2022r1-hb4036.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 2118,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4040": {
+     "path": "measures/2022R1/measure-2022r1-hb4040.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 6294,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4045": {
+     "path": "measures/2022R1/measure-2022r1-hb4045.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 10697,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4050": {
+     "path": "measures/2022R1/measure-2022r1-hb4050.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 2733,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4051": {
+     "path": "measures/2022R1/measure-2022r1-hb4051.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 7523,
+     "candidate_ors_bill_text": 6,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4058": {
+     "path": "measures/2022R1/measure-2022r1-hb4058.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 30067,
+     "candidate_ors_bill_text": 19,
+     "candidate_ors_relating_to_full": 1
+    },
+    "measure-2022r1-hb4066": {
+     "path": "measures/2022R1/measure-2022r1-hb4066.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 46372,
+     "candidate_ors_bill_text": 35,
+     "candidate_ors_relating_to_full": 4
+    },
+    "measure-2022r1-hb4072": {
+     "path": "measures/2022R1/measure-2022r1-hb4072.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 25234,
+     "candidate_ors_bill_text": 16,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4078": {
+     "path": "measures/2022R1/measure-2022r1-hb4078.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 3659,
+     "candidate_ors_bill_text": 1,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4079": {
+     "path": "measures/2022R1/measure-2022r1-hb4079.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 43015,
+     "candidate_ors_bill_text": 25,
+     "candidate_ors_relating_to_full": 1
+    },
+    "measure-2022r1-hb4092": {
+     "path": "measures/2022R1/measure-2022r1-hb4092.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 56924,
+     "candidate_ors_bill_text": 49,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4098": {
+     "path": "measures/2022R1/measure-2022r1-hb4098.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 21219,
+     "candidate_ors_bill_text": 8,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4102": {
+     "path": "measures/2022R1/measure-2022r1-hb4102.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 2284,
+     "candidate_ors_bill_text": 2,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4104": {
+     "path": "measures/2022R1/measure-2022r1-hb4104.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 17789,
+     "candidate_ors_bill_text": 5,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4107": {
+     "path": "measures/2022R1/measure-2022r1-hb4107.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 1401,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4111": {
+     "path": "measures/2022R1/measure-2022r1-hb4111.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 2191,
+     "candidate_ors_bill_text": 1,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4112": {
+     "path": "measures/2022R1/measure-2022r1-hb4112.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 1893,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4123": {
+     "path": "measures/2022R1/measure-2022r1-hb4123.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 10369,
+     "candidate_ors_bill_text": 2,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4127": {
+     "path": "measures/2022R1/measure-2022r1-hb4127.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 1715,
+     "candidate_ors_bill_text": 1,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4130": {
+     "path": "measures/2022R1/measure-2022r1-hb4130.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 3952,
+     "candidate_ors_bill_text": 2,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4139": {
+     "path": "measures/2022R1/measure-2022r1-hb4139.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 14583,
+     "candidate_ors_bill_text": 2,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4145": {
+     "path": "measures/2022R1/measure-2022r1-hb4145.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 2649,
+     "candidate_ors_bill_text": 1,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4153": {
+     "path": "measures/2022R1/measure-2022r1-hb4153.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 6938,
+     "candidate_ors_bill_text": 6,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4154": {
+     "path": "measures/2022R1/measure-2022r1-hb4154.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 1487,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb4155": {
+     "path": "measures/2022R1/measure-2022r1-hb4155.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 38852,
+     "candidate_ors_bill_text": 15,
+     "candidate_ors_relating_to_full": 2
+    },
+    "measure-2022r1-hb4156": {
+     "path": "measures/2022R1/measure-2022r1-hb4156.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 17755,
+     "candidate_ors_bill_text": 7,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-hb5202": {
+     "path": "measures/2022R1/measure-2022r1-hb5202.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 280365,
+     "candidate_ors_bill_text": 24,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-sb1501": {
+     "path": "measures/2022R1/measure-2022r1-sb1501.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 142316,
+     "candidate_ors_bill_text": 60,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-sb1510": {
+     "path": "measures/2022R1/measure-2022r1-sb1510.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 59784,
+     "candidate_ors_bill_text": 45,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-sb1511": {
+     "path": "measures/2022R1/measure-2022r1-sb1511.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 11573,
+     "candidate_ors_bill_text": 14,
+     "candidate_ors_relating_to_full": 2
+    },
+    "measure-2022r1-sb1522": {
+     "path": "measures/2022R1/measure-2022r1-sb1522.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 119907,
+     "candidate_ors_bill_text": 78,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-sb1531": {
+     "path": "measures/2022R1/measure-2022r1-sb1531.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 2353,
+     "candidate_ors_bill_text": 2,
+     "candidate_ors_relating_to_full": 1
+    },
+    "measure-2022r1-sb1535": {
+     "path": "measures/2022R1/measure-2022r1-sb1535.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 1487,
+     "candidate_ors_bill_text": 1,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-sb1536": {
+     "path": "measures/2022R1/measure-2022r1-sb1536.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 76540,
+     "candidate_ors_bill_text": 39,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-sb1538": {
+     "path": "measures/2022R1/measure-2022r1-sb1538.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 13076,
+     "candidate_ors_bill_text": 10,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-sb1540": {
+     "path": "measures/2022R1/measure-2022r1-sb1540.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 1075,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-sb1541": {
+     "path": "measures/2022R1/measure-2022r1-sb1541.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 14295,
+     "candidate_ors_bill_text": 14,
+     "candidate_ors_relating_to_full": 2
+    },
+    "measure-2022r1-sb1543": {
+     "path": "measures/2022R1/measure-2022r1-sb1543.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 11222,
+     "candidate_ors_bill_text": 1,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-sb1545": {
+     "path": "measures/2022R1/measure-2022r1-sb1545.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 44643,
+     "candidate_ors_bill_text": 11,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-sb1547": {
+     "path": "measures/2022R1/measure-2022r1-sb1547.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 79052,
+     "candidate_ors_bill_text": 80,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-sb1557": {
+     "path": "measures/2022R1/measure-2022r1-sb1557.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 4403,
+     "candidate_ors_bill_text": 7,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-sb1558": {
+     "path": "measures/2022R1/measure-2022r1-sb1558.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 5800,
+     "candidate_ors_bill_text": 10,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-sb1569": {
+     "path": "measures/2022R1/measure-2022r1-sb1569.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 6817,
+     "candidate_ors_bill_text": 2,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-sb1573": {
+     "path": "measures/2022R1/measure-2022r1-sb1573.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 2717,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-sb1579": {
+     "path": "measures/2022R1/measure-2022r1-sb1579.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 7396,
+     "candidate_ors_bill_text": 1,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-sb5701": {
+     "path": "measures/2022R1/measure-2022r1-sb5701.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 26362,
+     "candidate_ors_bill_text": 9,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-sb5702": {
+     "path": "measures/2022R1/measure-2022r1-sb5702.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 7656,
+     "candidate_ors_bill_text": 1,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-sb5703": {
+     "path": "measures/2022R1/measure-2022r1-sb5703.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 9063,
+     "candidate_ors_bill_text": 3,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2022r1-sjr201": {
+     "path": "measures/2022R1/measure-2022r1-sjr201.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 7757,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    }
+   },
+   "session_name": "2022 Regular Session",
+   "metadata_snapshot": "measures-2022r1",
+   "metadata_sha256": "0acdcfea3b9250961be7adbe1b2d5f75259a82d9fe2dbc86f24a21268aafa1d1",
+   "measures_total_odata_count": 275,
+   "measure_documents_total_odata_count": 764,
+   "measures_processed_this_run": 56,
+   "last_run": "2026-07-27",
+   "scope": "appropriations-only",
+   "scope_note": "Only measures whose catch line, relating-to or summary matched an appropriation pattern were mirrored. The session's other measures exist upstream and are NOT absent from the legislature — they are absent from this mirror. The unfiltered metadata snapshot for the session is still committed under _meta/snapshots/."
+  },
+  "2020S2": {
+   "measures": {
+    "measure-2020s2-hb4303": {
+     "path": "measures/2020S2/measure-2020s2-hb4303.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 2704,
+     "candidate_ors_bill_text": 2,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020s2-hb4304": {
+     "path": "measures/2020S2/measure-2020s2-hb4304.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 83036,
+     "candidate_ors_bill_text": 121,
+     "candidate_ors_relating_to_full": 16
+    },
+    "measure-2020s2-sb5721": {
+     "path": "measures/2020S2/measure-2020s2-sb5721.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 17865,
+     "candidate_ors_bill_text": 7,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020s2-sb5723": {
+     "path": "measures/2020S2/measure-2020s2-sb5723.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 164709,
+     "candidate_ors_bill_text": 8,
+     "candidate_ors_relating_to_full": 0
+    }
+   },
+   "session_name": "2020 2nd Special Session",
+   "metadata_snapshot": "measures-2020s2",
+   "metadata_sha256": "43c2ea0e55c05819f3966c27b0c28352318942231fc55ba079c0d152e82222e7",
+   "measures_total_odata_count": 13,
+   "measure_documents_total_odata_count": 29,
+   "measures_processed_this_run": 4,
+   "last_run": "2026-07-27",
+   "scope": "appropriations-only",
+   "scope_note": "Only measures whose catch line, relating-to or summary matched an appropriation pattern were mirrored. The session's other measures exist upstream and are NOT absent from the legislature — they are absent from this mirror. The unfiltered metadata snapshot for the session is still committed under _meta/snapshots/."
+  },
+  "2020S1": {
+   "measures": {
+    "measure-2020s1-hb4205": {
+     "path": "measures/2020S1/measure-2020s1-hb4205.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 5757,
+     "candidate_ors_bill_text": 6,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020s1-hb4207": {
+     "path": "measures/2020S1/measure-2020s1-hb4207.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 16966,
+     "candidate_ors_bill_text": 15,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020s1-hb4209": {
+     "path": "measures/2020S1/measure-2020s1-hb4209.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 29042,
+     "candidate_ors_bill_text": 17,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020s1-hb4212": {
+     "path": "measures/2020S1/measure-2020s1-hb4212.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 67110,
+     "candidate_ors_bill_text": 58,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020s1-hb5211": {
+     "path": "measures/2020S1/measure-2020s1-hb5211.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 2106,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020s1-sb1601": {
+     "path": "measures/2020S1/measure-2020s1-sb1601.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 43763,
+     "candidate_ors_bill_text": 73,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020s1-sb1602": {
+     "path": "measures/2020S1/measure-2020s1-sb1602.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 28713,
+     "candidate_ors_bill_text": 10,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020s1-sb1603": {
+     "path": "measures/2020S1/measure-2020s1-sb1603.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 32157,
+     "candidate_ors_bill_text": 7,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020s1-sb5711": {
+     "path": "measures/2020S1/measure-2020s1-sb5711.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 4961,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    }
+   },
+   "session_name": "2020 1st Special Session",
+   "metadata_snapshot": "measures-2020s1",
+   "metadata_sha256": "1318decacc1c9e49d195d8647171c90cd4f9ab8db2c505329b7c403783547da6",
+   "measures_total_odata_count": 26,
+   "measure_documents_total_odata_count": 78,
+   "measures_processed_this_run": 9,
+   "last_run": "2026-07-27",
+   "scope": "appropriations-only",
+   "scope_note": "Only measures whose catch line, relating-to or summary matched an appropriation pattern were mirrored. The session's other measures exist upstream and are NOT absent from the legislature — they are absent from this mirror. The unfiltered metadata snapshot for the session is still committed under _meta/snapshots/."
+  },
+  "2018R1": {
+   "measures": {
+    "measure-2018r1-hb4001": {
+     "path": "measures/2018R1/measure-2018r1-hb4001.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 112569,
+     "candidate_ors_bill_text": 48,
+     "candidate_ors_relating_to_full": 13
+    },
+    "measure-2018r1-hb4003": {
+     "path": "measures/2018R1/measure-2018r1-hb4003.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 18895,
+     "candidate_ors_bill_text": 12,
+     "candidate_ors_relating_to_full": 3
+    },
+    "measure-2018r1-hb4004": {
+     "path": "measures/2018R1/measure-2018r1-hb4004.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 41182,
+     "candidate_ors_bill_text": 28,
+     "candidate_ors_relating_to_full": 9
+    },
+    "measure-2018r1-hb4006": {
+     "path": "measures/2018R1/measure-2018r1-hb4006.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 6314,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-hb4015": {
+     "path": "measures/2018R1/measure-2018r1-hb4015.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 9416,
+     "candidate_ors_bill_text": 2,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-hb4017": {
+     "path": "measures/2018R1/measure-2018r1-hb4017.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 3653,
+     "candidate_ors_bill_text": 2,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-hb4020": {
+     "path": "measures/2018R1/measure-2018r1-hb4020.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 70951,
+     "candidate_ors_bill_text": 53,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-hb4022": {
+     "path": "measures/2018R1/measure-2018r1-hb4022.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 7517,
+     "candidate_ors_bill_text": 2,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-hb4023": {
+     "path": "measures/2018R1/measure-2018r1-hb4023.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 12935,
+     "candidate_ors_bill_text": 9,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-hb4028": {
+     "path": "measures/2018R1/measure-2018r1-hb4028.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 45884,
+     "candidate_ors_bill_text": 34,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-hb4039": {
+     "path": "measures/2018R1/measure-2018r1-hb4039.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 11483,
+     "candidate_ors_bill_text": 4,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-hb4040": {
+     "path": "measures/2018R1/measure-2018r1-hb4040.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 8339,
+     "candidate_ors_bill_text": 3,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-hb4042": {
+     "path": "measures/2018R1/measure-2018r1-hb4042.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 5032,
+     "candidate_ors_bill_text": 3,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-hb4072": {
+     "path": "measures/2018R1/measure-2018r1-hb4072.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 10384,
+     "candidate_ors_bill_text": 8,
+     "candidate_ors_relating_to_full": 3
+    },
+    "measure-2018r1-hb4079": {
+     "path": "measures/2018R1/measure-2018r1-hb4079.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 3880,
+     "candidate_ors_bill_text": 4,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-hb4089": {
+     "path": "measures/2018R1/measure-2018r1-hb4089.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 40371,
+     "candidate_ors_bill_text": 82,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-hb4091": {
+     "path": "measures/2018R1/measure-2018r1-hb4091.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 49420,
+     "candidate_ors_bill_text": 13,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-hb4105": {
+     "path": "measures/2018R1/measure-2018r1-hb4105.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 54748,
+     "candidate_ors_bill_text": 56,
+     "candidate_ors_relating_to_full": 3
+    },
+    "measure-2018r1-hb4106": {
+     "path": "measures/2018R1/measure-2018r1-hb4106.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 3954,
+     "candidate_ors_bill_text": 3,
+     "candidate_ors_relating_to_full": 1
+    },
+    "measure-2018r1-hb4117": {
+     "path": "measures/2018R1/measure-2018r1-hb4117.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 5248,
+     "candidate_ors_bill_text": 12,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-hb4118": {
+     "path": "measures/2018R1/measure-2018r1-hb4118.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 4289,
+     "candidate_ors_bill_text": 1,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-hb4121": {
+     "path": "measures/2018R1/measure-2018r1-hb4121.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 16378,
+     "candidate_ors_bill_text": 6,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-hb4139": {
+     "path": "measures/2018R1/measure-2018r1-hb4139.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 20080,
+     "candidate_ors_bill_text": 9,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-hb4143": {
+     "path": "measures/2018R1/measure-2018r1-hb4143.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 9598,
+     "candidate_ors_bill_text": 6,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-hb4152": {
+     "path": "measures/2018R1/measure-2018r1-hb4152.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 2472,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-hb4159": {
+     "path": "measures/2018R1/measure-2018r1-hb4159.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 4338,
+     "candidate_ors_bill_text": 1,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-hb4163": {
+     "path": "measures/2018R1/measure-2018r1-hb4163.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 38494,
+     "candidate_ors_bill_text": 44,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-hb5201": {
+     "path": "measures/2018R1/measure-2018r1-hb5201.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 141301,
+     "candidate_ors_bill_text": 4,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-hjr203": {
+     "path": "measures/2018R1/measure-2018r1-hjr203.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 2611,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-sb1507": {
+     "path": "measures/2018R1/measure-2018r1-sb1507.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 115210,
+     "candidate_ors_bill_text": 49,
+     "candidate_ors_relating_to_full": 13
+    },
+    "measure-2018r1-sb1516": {
+     "path": "measures/2018R1/measure-2018r1-sb1516.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 12701,
+     "candidate_ors_bill_text": 3,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-sb1520": {
+     "path": "measures/2018R1/measure-2018r1-sb1520.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 102891,
+     "candidate_ors_bill_text": 48,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-sb1528": {
+     "path": "measures/2018R1/measure-2018r1-sb1528.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 12399,
+     "candidate_ors_bill_text": 40,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-sb1529": {
+     "path": "measures/2018R1/measure-2018r1-sb1529.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 94924,
+     "candidate_ors_bill_text": 107,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-sb1543": {
+     "path": "measures/2018R1/measure-2018r1-sb1543.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 83229,
+     "candidate_ors_bill_text": 88,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-sb1545": {
+     "path": "measures/2018R1/measure-2018r1-sb1545.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 4855,
+     "candidate_ors_bill_text": 2,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-sb1552": {
+     "path": "measures/2018R1/measure-2018r1-sb1552.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 33574,
+     "candidate_ors_bill_text": 22,
+     "candidate_ors_relating_to_full": 10
+    },
+    "measure-2018r1-sb1555": {
+     "path": "measures/2018R1/measure-2018r1-sb1555.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 12390,
+     "candidate_ors_bill_text": 10,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-sb1559": {
+     "path": "measures/2018R1/measure-2018r1-sb1559.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 4060,
+     "candidate_ors_bill_text": 4,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-sb1561": {
+     "path": "measures/2018R1/measure-2018r1-sb1561.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 70193,
+     "candidate_ors_bill_text": 52,
+     "candidate_ors_relating_to_full": 13
+    },
+    "measure-2018r1-sb1566": {
+     "path": "measures/2018R1/measure-2018r1-sb1566.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 22329,
+     "candidate_ors_bill_text": 14,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-sb5701": {
+     "path": "measures/2018R1/measure-2018r1-sb5701.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 13430,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-sb5702": {
+     "path": "measures/2018R1/measure-2018r1-sb5702.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 20847,
+     "candidate_ors_bill_text": 6,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2018r1-sb5703": {
+     "path": "measures/2018R1/measure-2018r1-sb5703.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 8367,
+     "candidate_ors_bill_text": 4,
+     "candidate_ors_relating_to_full": 0
+    }
+   },
+   "session_name": "2018 Regular Session",
+   "metadata_snapshot": "measures-2018r1",
+   "metadata_sha256": "bca18089f38921052b3a5eaec76cd832e1ebed6c2cb2100be71a9423d261c9a8",
+   "measures_total_odata_count": 259,
+   "measure_documents_total_odata_count": 774,
+   "measures_processed_this_run": 44,
+   "last_run": "2026-07-27",
+   "scope": "appropriations-only",
+   "scope_note": "Only measures whose catch line, relating-to or summary matched an appropriation pattern were mirrored. The session's other measures exist upstream and are NOT absent from the legislature — they are absent from this mirror. The unfiltered metadata snapshot for the session is still committed under _meta/snapshots/."
+  },
+  "2024S1": {
+   "measures": {
+    "measure-2024s1-sb5801": {
+     "path": "measures/2024S1/measure-2024s1-sb5801.md",
+     "status": "bill_text",
+     "bill_text_version": "Enrolled",
+     "bill_text_chars": 4800,
+     "candidate_ors_bill_text": 1,
+     "candidate_ors_relating_to_full": 0
+    }
+   },
+   "session_name": "2024 1st Special Session",
+   "metadata_snapshot": "measures-2024s1",
+   "metadata_sha256": "1e1e21e2926fd60e08dc4271544c05ba0c99ea668fd8c7c6df9fd58c67115acf",
+   "measures_total_odata_count": 2,
+   "measure_documents_total_odata_count": 4,
+   "measures_processed_this_run": 1,
+   "last_run": "2026-07-27",
+   "scope": "appropriations-only",
+   "scope_note": "Only measures whose catch line, relating-to or summary matched an appropriation pattern were mirrored. The session's other measures exist upstream and are NOT absent from the legislature — they are absent from this mirror. The unfiltered metadata snapshot for the session is still committed under _meta/snapshots/."
+  },
+  "2021S1": {
+   "session_name": "2021 1st Special Session",
+   "metadata_snapshot": "measures-2021s1",
+   "metadata_sha256": "ff3df3746fff623b128a033db8cf507083d532d55d86d6327fa1de79c7e4e10c",
+   "measures_total_odata_count": 4,
+   "measure_documents_total_odata_count": 9,
+   "measures_processed_this_run": 0,
+   "last_run": "2026-07-27",
+   "scope": "appropriations-only",
+   "scope_note": "Only measures whose catch line, relating-to or summary matched an appropriation pattern were mirrored. The session's other measures exist upstream and are NOT absent from the legislature — they are absent from this mirror. The unfiltered metadata snapshot for the session is still committed under _meta/snapshots/."
+  },
+  "2020R1": {
+   "measures": {
+    "measure-2020r1-hb4001": {
+     "path": "measures/2020R1/measure-2020r1-hb4001.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 1339,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 3
+    },
+    "measure-2020r1-hb4003": {
+     "path": "measures/2020R1/measure-2020r1-hb4003.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 27494,
+     "candidate_ors_bill_text": 26,
+     "candidate_ors_relating_to_full": 7
+    },
+    "measure-2020r1-hb4010": {
+     "path": "measures/2020R1/measure-2020r1-hb4010.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 4507,
+     "candidate_ors_bill_text": 1,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb4015": {
+     "path": "measures/2020R1/measure-2020r1-hb4015.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 1438,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 2
+    },
+    "measure-2020r1-hb4018": {
+     "path": "measures/2020R1/measure-2020r1-hb4018.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 1470,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb4025": {
+     "path": "measures/2020R1/measure-2020r1-hb4025.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 37029,
+     "candidate_ors_bill_text": 24,
+     "candidate_ors_relating_to_full": 3
+    },
+    "measure-2020r1-hb4028": {
+     "path": "measures/2020R1/measure-2020r1-hb4028.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 12120,
+     "candidate_ors_bill_text": 7,
+     "candidate_ors_relating_to_full": 2
+    },
+    "measure-2020r1-hb4032": {
+     "path": "measures/2020R1/measure-2020r1-hb4032.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 1440,
+     "candidate_ors_bill_text": 1,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb4033": {
+     "path": "measures/2020R1/measure-2020r1-hb4033.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 19230,
+     "candidate_ors_bill_text": 4,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb4039": {
+     "path": "measures/2020R1/measure-2020r1-hb4039.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 1445,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb4040": {
+     "path": "measures/2020R1/measure-2020r1-hb4040.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 8506,
+     "candidate_ors_bill_text": 2,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb4043": {
+     "path": "measures/2020R1/measure-2020r1-hb4043.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 4360,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb4054": {
+     "path": "measures/2020R1/measure-2020r1-hb4054.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 2470,
+     "candidate_ors_bill_text": 2,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb4070": {
+     "path": "measures/2020R1/measure-2020r1-hb4070.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 2700,
+     "candidate_ors_bill_text": 1,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb4071": {
+     "path": "measures/2020R1/measure-2020r1-hb4071.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 3222,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb4074": {
+     "path": "measures/2020R1/measure-2020r1-hb4074.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 22734,
+     "candidate_ors_bill_text": 47,
+     "candidate_ors_relating_to_full": 7
+    },
+    "measure-2020r1-hb4079": {
+     "path": "measures/2020R1/measure-2020r1-hb4079.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 32919,
+     "candidate_ors_bill_text": 7,
+     "candidate_ors_relating_to_full": 3
+    },
+    "measure-2020r1-hb4081": {
+     "path": "measures/2020R1/measure-2020r1-hb4081.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 33183,
+     "candidate_ors_bill_text": 38,
+     "candidate_ors_relating_to_full": 5
+    },
+    "measure-2020r1-hb4084": {
+     "path": "measures/2020R1/measure-2020r1-hb4084.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 6116,
+     "candidate_ors_bill_text": 3,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb4085": {
+     "path": "measures/2020R1/measure-2020r1-hb4085.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 2051,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb4087": {
+     "path": "measures/2020R1/measure-2020r1-hb4087.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 13021,
+     "candidate_ors_bill_text": 26,
+     "candidate_ors_relating_to_full": 1
+    },
+    "measure-2020r1-hb4091": {
+     "path": "measures/2020R1/measure-2020r1-hb4091.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 2168,
+     "candidate_ors_bill_text": 1,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb4096": {
+     "path": "measures/2020R1/measure-2020r1-hb4096.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 81465,
+     "candidate_ors_bill_text": 96,
+     "candidate_ors_relating_to_full": 6
+    },
+    "measure-2020r1-hb4111": {
+     "path": "measures/2020R1/measure-2020r1-hb4111.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 12297,
+     "candidate_ors_bill_text": 6,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb4112": {
+     "path": "measures/2020R1/measure-2020r1-hb4112.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 24497,
+     "candidate_ors_bill_text": 25,
+     "candidate_ors_relating_to_full": 7
+    },
+    "measure-2020r1-hb4120": {
+     "path": "measures/2020R1/measure-2020r1-hb4120.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 1738,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb4121": {
+     "path": "measures/2020R1/measure-2020r1-hb4121.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 1319,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb4123": {
+     "path": "measures/2020R1/measure-2020r1-hb4123.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 9843,
+     "candidate_ors_bill_text": 6,
+     "candidate_ors_relating_to_full": 2
+    },
+    "measure-2020r1-hb4127": {
+     "path": "measures/2020R1/measure-2020r1-hb4127.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 7134,
+     "candidate_ors_bill_text": 3,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb4131": {
+     "path": "measures/2020R1/measure-2020r1-hb4131.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 6809,
+     "candidate_ors_bill_text": 1,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb4133": {
+     "path": "measures/2020R1/measure-2020r1-hb4133.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 1623,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb4136": {
+     "path": "measures/2020R1/measure-2020r1-hb4136.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 5199,
+     "candidate_ors_bill_text": 7,
+     "candidate_ors_relating_to_full": 1
+    },
+    "measure-2020r1-hb4137": {
+     "path": "measures/2020R1/measure-2020r1-hb4137.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 2943,
+     "candidate_ors_bill_text": 4,
+     "candidate_ors_relating_to_full": 1
+    },
+    "measure-2020r1-hb4141": {
+     "path": "measures/2020R1/measure-2020r1-hb4141.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 2424,
+     "candidate_ors_bill_text": 4,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb4143": {
+     "path": "measures/2020R1/measure-2020r1-hb4143.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 1643,
+     "candidate_ors_bill_text": 2,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb4146": {
+     "path": "measures/2020R1/measure-2020r1-hb4146.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 8309,
+     "candidate_ors_bill_text": 3,
+     "candidate_ors_relating_to_full": 1
+    },
+    "measure-2020r1-hb4156": {
+     "path": "measures/2020R1/measure-2020r1-hb4156.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 2295,
+     "candidate_ors_bill_text": 1,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb4161": {
+     "path": "measures/2020R1/measure-2020r1-hb4161.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 5815,
+     "candidate_ors_bill_text": 1,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb4163": {
+     "path": "measures/2020R1/measure-2020r1-hb4163.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 14685,
+     "candidate_ors_bill_text": 20,
+     "candidate_ors_relating_to_full": 6
+    },
+    "measure-2020r1-hb4165": {
+     "path": "measures/2020R1/measure-2020r1-hb4165.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 12374,
+     "candidate_ors_bill_text": 7,
+     "candidate_ors_relating_to_full": 2
+    },
+    "measure-2020r1-hb4166": {
+     "path": "measures/2020R1/measure-2020r1-hb4166.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 4623,
+     "candidate_ors_bill_text": 1,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb4168": {
+     "path": "measures/2020R1/measure-2020r1-hb4168.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 837,
+     "candidate_ors_bill_text": 2,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb5201": {
+     "path": "measures/2020R1/measure-2020r1-hb5201.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 6080,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb5202": {
+     "path": "measures/2020R1/measure-2020r1-hb5202.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 2667,
+     "candidate_ors_bill_text": 2,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hb5204": {
+     "path": "measures/2020R1/measure-2020r1-hb5204.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 20089,
+     "candidate_ors_bill_text": 2,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-hjr202": {
+     "path": "measures/2020R1/measure-2020r1-hjr202.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 3026,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-sb1502": {
+     "path": "measures/2020R1/measure-2020r1-sb1502.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 11157,
+     "candidate_ors_bill_text": 2,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-sb1504": {
+     "path": "measures/2020R1/measure-2020r1-sb1504.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 1626,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-sb1505": {
+     "path": "measures/2020R1/measure-2020r1-sb1505.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 10330,
+     "candidate_ors_bill_text": 9,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-sb1508": {
+     "path": "measures/2020R1/measure-2020r1-sb1508.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 2722,
+     "candidate_ors_bill_text": 1,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-sb1513": {
+     "path": "measures/2020R1/measure-2020r1-sb1513.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 10973,
+     "candidate_ors_bill_text": 7,
+     "candidate_ors_relating_to_full": 1
+    },
+    "measure-2020r1-sb1514": {
+     "path": "measures/2020R1/measure-2020r1-sb1514.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 5243,
+     "candidate_ors_bill_text": 1,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-sb1516": {
+     "path": "measures/2020R1/measure-2020r1-sb1516.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 5776,
+     "candidate_ors_bill_text": 0,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-sb1520": {
+     "path": "measures/2020R1/measure-2020r1-sb1520.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 8024,
+     "candidate_ors_bill_text": 3,
+     "candidate_ors_relating_to_full": 2
+    },
+    "measure-2020r1-sb1521": {
+     "path": "measures/2020R1/measure-2020r1-sb1521.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 25497,
+     "candidate_ors_bill_text": 20,
+     "candidate_ors_relating_to_full": 5
+    },
+    "measure-2020r1-sb1532": {
+     "path": "measures/2020R1/measure-2020r1-sb1532.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 7550,
+     "candidate_ors_bill_text": 4,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-sb1546": {
+     "path": "measures/2020R1/measure-2020r1-sb1546.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 29878,
+     "candidate_ors_bill_text": 33,
+     "candidate_ors_relating_to_full": 10
+    },
+    "measure-2020r1-sb1554": {
+     "path": "measures/2020R1/measure-2020r1-sb1554.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 7300,
+     "candidate_ors_bill_text": 2,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-sb1556": {
+     "path": "measures/2020R1/measure-2020r1-sb1556.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 5696,
+     "candidate_ors_bill_text": 2,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-sb1558": {
+     "path": "measures/2020R1/measure-2020r1-sb1558.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 2610,
+     "candidate_ors_bill_text": 1,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-sb1562": {
+     "path": "measures/2020R1/measure-2020r1-sb1562.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 4728,
+     "candidate_ors_bill_text": 1,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-sb1565": {
+     "path": "measures/2020R1/measure-2020r1-sb1565.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 8048,
+     "candidate_ors_bill_text": 2,
+     "candidate_ors_relating_to_full": 1
+    },
+    "measure-2020r1-sb1571": {
+     "path": "measures/2020R1/measure-2020r1-sb1571.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 6729,
+     "candidate_ors_bill_text": 1,
+     "candidate_ors_relating_to_full": 0
+    },
+    "measure-2020r1-sb1573": {
+     "path": "measures/2020R1/measure-2020r1-sb1573.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 55149,
+     "candidate_ors_bill_text": 51,
+     "candidate_ors_relating_to_full": 7
+    },
+    "measure-2020r1-sb1575": {
+     "path": "measures/2020R1/measure-2020r1-sb1575.md",
+     "status": "bill_text",
+     "bill_text_version": "Introduced",
+     "bill_text_chars": 64727,
+     "candidate_ors_bill_text": 27,
+     "candidate_ors_relating_to_full": 8
+    }
+   },
+   "session_name": "2020 Regular Session",
+   "metadata_snapshot": "measures-2020r1",
+   "metadata_sha256": "2a775c19ee85ee35ecd2f5357c5836b31665720ca6d5d29a08b2b885e54625bc",
+   "measures_total_odata_count": 276,
+   "measure_documents_total_odata_count": 632,
+   "measures_processed_this_run": 65,
+   "last_run": "2026-07-27",
+   "scope": "appropriations-only",
+   "scope_note": "Only measures whose catch line, relating-to or summary matched an appropriation pattern were mirrored. The session's other measures exist upstream and are NOT absent from the legislature — they are absent from this mirror. The unfiltered metadata snapshot for the session is still committed under _meta/snapshots/."
+  }
+ },
+ "expected_sessions": {
+  "2024S1": {
+   "key": "2024S1",
+   "name": "2024S1",
+   "kind": "",
+   "n": 1,
+   "segments": [
+    {
+     "k": "neither",
+     "label": "No ORS citation found",
+     "v": 0
+    },
+    {
+     "k": "both",
+     "label": "In the summary and the text",
+     "v": 0
+    },
+    {
+     "k": "textonly",
+     "label": "Only in the bill text",
+     "v": 1
+    }
+   ],
+   "summary_only": 0,
+   "cites_text": 1,
+   "cites_summary": 0,
+   "pct_text": 100.0,
+   "pct_summary": 0.0,
+   "ratio": null
+  },
+  "2022R1": {
+   "key": "2022R1",
+   "name": "2022R1",
+   "kind": "",
+   "n": 56,
+   "segments": [
+    {
+     "k": "neither",
+     "label": "No ORS citation found",
+     "v": 11
+    },
+    {
+     "k": "both",
+     "label": "In the summary and the text",
+     "v": 8
+    },
+    {
+     "k": "textonly",
+     "label": "Only in the bill text",
+     "v": 37
+    }
+   ],
+   "summary_only": 0,
+   "cites_text": 862,
+   "cites_summary": 14,
+   "pct_text": 80.4,
+   "pct_summary": 14.3,
+   "ratio": 61.6
+  },
+  "2021S1": {
+   "key": "2021S1",
+   "name": "2021S1",
+   "kind": "",
+   "n": 0,
+   "segments": [
+    {
+     "k": "neither",
+     "label": "No ORS citation found",
+     "v": 0
+    },
+    {
+     "k": "both",
+     "label": "In the summary and the text",
+     "v": 0
+    },
+    {
+     "k": "textonly",
+     "label": "Only in the bill text",
+     "v": 0
+    }
+   ],
+   "summary_only": 0,
+   "cites_text": 0,
+   "cites_summary": 0,
+   "pct_text": 0,
+   "pct_summary": 0,
+   "ratio": null
+  },
+  "2020S2": {
+   "key": "2020S2",
+   "name": "2020S2",
+   "kind": "",
+   "n": 4,
+   "segments": [
+    {
+     "k": "neither",
+     "label": "No ORS citation found",
+     "v": 0
+    },
+    {
+     "k": "both",
+     "label": "In the summary and the text",
+     "v": 1
+    },
+    {
+     "k": "textonly",
+     "label": "Only in the bill text",
+     "v": 3
+    }
+   ],
+   "summary_only": 0,
+   "cites_text": 138,
+   "cites_summary": 16,
+   "pct_text": 100.0,
+   "pct_summary": 25.0,
+   "ratio": 8.6
+  },
+  "2020S1": {
+   "key": "2020S1",
+   "name": "2020S1",
+   "kind": "",
+   "n": 9,
+   "segments": [
+    {
+     "k": "neither",
+     "label": "No ORS citation found",
+     "v": 2
+    },
+    {
+     "k": "both",
+     "label": "In the summary and the text",
+     "v": 0
+    },
+    {
+     "k": "textonly",
+     "label": "Only in the bill text",
+     "v": 7
+    }
+   ],
+   "summary_only": 0,
+   "cites_text": 186,
+   "cites_summary": 0,
+   "pct_text": 77.8,
+   "pct_summary": 0.0,
+   "ratio": null
+  },
+  "2020R1": {
+   "key": "2020R1",
+   "name": "2020R1",
+   "kind": "",
+   "n": 65,
+   "segments": [
+    {
+     "k": "neither",
+     "label": "No ORS citation found",
+     "v": 12
+    },
+    {
+     "k": "both",
+     "label": "In the summary and the text",
+     "v": 22
+    },
+    {
+     "k": "textonly",
+     "label": "Only in the bill text",
+     "v": 29
+    }
+   ],
+   "summary_only": 2,
+   "cites_text": 550,
+   "cites_summary": 93,
+   "pct_text": 78.5,
+   "pct_summary": 36.9,
+   "ratio": 5.9
+  },
+  "2018R1": {
+   "key": "2018R1",
+   "name": "2018R1",
+   "kind": "",
+   "n": 44,
+   "segments": [
+    {
+     "k": "neither",
+     "label": "No ORS citation found",
+     "v": 4
+    },
+    {
+     "k": "both",
+     "label": "In the summary and the text",
+     "v": 9
+    },
+    {
+     "k": "textonly",
+     "label": "Only in the bill text",
+     "v": 31
+    }
+   ],
+   "summary_only": 0,
+   "cites_text": 898,
+   "cites_summary": 68,
+   "pct_text": 90.9,
+   "pct_summary": 20.5,
+   "ratio": 13.2
+  }
+ },
+ "expected_note": "Candidate ORS citations extracted from mirrored bill text and from the measure's RelatingToFull summary. These are references found in the document, not an amend list — a bill may cite a statute without changing it. Non-authoritative; verify against the official text."
+}
