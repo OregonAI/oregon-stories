@@ -88,8 +88,11 @@ stories:
     titled "What the Legislature amends" with the claim "Which ORS chapters each
     session's measures touch"; neither matched the chart (per-session shares of measures
     whose summary and/or text cite ORS) or the corpus's own rule that these regex
-    candidates are never called amendments. The card title is the port's one wording
-    change, for the owner to confirm.
+    candidates are never called amendments. The card title is the port's one change to
+    published wording, for the owner to confirm. The page itself keeps the source's heading,
+    lede and note word for word; its eyebrow is the repo's house form (oregon-stories ·
+    oregon-legislature) rather than the source's, and a session with no kind shows no
+    separator dot.
 - {id: vendor_concentration, status: published, kind: local,
    title: "Vendor concentration", corpora: [oregon-budget]}
 - {id: audits_kpm, status: published, kind: local,

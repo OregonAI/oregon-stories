@@ -74,7 +74,10 @@ def test_build_renders_a_self_contained_page_that_says_candidate_not_amended(mon
     slug, claim, page = bsc.build()
     assert slug == "bill-statute-citations"
     assert "measures" in claim
-    assert FX["expected_note"] in page.replace("\\u2014", "—") or "not an amend list" in page
+    assert FX["expected_note"] in page
+    assert "Bills cite far more statutes than they say they do" in page
+    assert ("statutes the bill actually references \u2014 and almost never catches one "
+            "the text misses.") in page
     assert "amended" not in page.lower().replace("not an amend list", "")
     # no asset the page would fetch at view time
     assert "<script src" not in page and "<link " not in page and "@import" not in page

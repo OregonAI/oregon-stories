@@ -122,7 +122,8 @@ document.getElementById('lg').innerHTML = D.sessions[0].segments.map(function(g)
 document.getElementById('cap').textContent =
   'The reverse case is almost nonexistent \\u2014 a measure whose summary cites a statute ' +
   'its text does not: ' +
-  D.sessions.map(function(s){ return s.summary_only + ' in ' + s.key; }).join(', ') + '.';
+  D.sessions.map(function(s){ return s.summary_only + ' in ' + s.key; }).join(', ') + '. ' +
+  D.note;
 document.getElementById('tablewrap').innerHTML =
   '<table><thead><tr><th>Session</th><th class="num">Measures</th>' +
   D.sessions[0].segments.map(function(g){
@@ -188,7 +189,7 @@ CSS = """<style>
 
 def render(sessions: list[dict], sources: list[dict] | None = None,
            generated: str = "") -> str:
-    data = {"sessions": sessions, "kpi": kpis(sessions)}
+    data = {"sessions": sessions, "kpi": kpis(sessions), "note": NOTE}
     script = SCRIPT.replace("__DATA__", json.dumps(data, ensure_ascii=False,
                                                     separators=(",", ":")).replace("</", "<\\/"))
     body = (CSS +
@@ -202,7 +203,8 @@ def render(sessions: list[dict], sources: list[dict] | None = None,
             '<p id="cap" style="color:var(--ink2);font-size:13px"></p></div>')
     lede = ("Every measure carries a one-line summary of what it relates to. Comparing "
             "that summary against the bill's own text shows the summary catches a minority "
-            "of the statutes the bill references, and rarely catches one the text lacks.")
+            "of the statutes the bill actually references \u2014 and almost never catches "
+            "one the text misses.")
     caveats = (
         "<p><b>These are candidates, not an amend list.</b> Each count is a pattern match "
         "for ORS citations over a measure's whole mirrored text, boilerplate "
@@ -213,7 +215,7 @@ def render(sessions: list[dict], sources: list[dict] | None = None,
         "session's share is a share of the measures the catalog holds for it, not of every "
         "measure introduced. Non-authoritative &mdash; verify against the official text.</p>")
     return viz.chart_page(
-        title="Bills cite more statutes than they say they do",
+        title="Bills cite far more statutes than they say they do",
         eyebrow="oregon-stories · oregon-legislature",
         lede_html=html.escape(lede), body_html=body, caveats_html=caveats,
         sources=sources if sources is not None else sources_for_footer(),
@@ -225,6 +227,7 @@ def build() -> tuple[str, str, str]:
                                    "Legislature measure catalog"))
     sessions = session_rows(catalog)
     head = sessions[0]
-    claim = (f"{kpis(sessions)[0]['v']} of {head['name']} measures cite ORS in their text; "
-             f"{kpis(sessions)[1]['v']} say so in the summary field")
+    kpi = kpis(sessions)
+    claim = (f"{kpi[0]['v']} of {head['name']} measures cite ORS in their text; "
+             f"{kpi[1]['v']} say so in the summary field")
     return SLUG, claim, render(sessions)
