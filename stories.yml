@@ -139,8 +139,8 @@ stories:
 # erf_topic_map and leg_topic_map (kind: external, published) retired here
 # (oregon-stories#2), owner decision 2026-12-14: the semantic topic maps are retired
 # and their pages (executive-regulatory-frameworks/topic-map.html,
-# oregon-legislature/topic-map.html) are deleted in their own repos, so the cards
-# would point at 404s. Removed, not drafted: the manifest's only statuses are
+# oregon-legislature/topic-map.html) are being deleted in their own repos (ERF#488 and
+# oregon-legislature#73, both open when this was written), so the cards would point at 404s. Removed, not drafted: the manifest's only statuses are
 # published/draft, and a draft would keep a dead URL on the drafts index.
 # erf_governor_priorities (kind: external, draft) retired here (oregon-stories#2):
 # its target, executive-regulatory-frameworks/governor-priorities.html, answers 404
