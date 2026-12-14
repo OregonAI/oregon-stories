@@ -42,3 +42,12 @@ def test_statute_operationalization_is_ported_to_a_local_story():
     assert e["kind"] == "local" and e["status"] == "published"
     assert e["corpora"] == ["executive-regulatory-frameworks"]
     assert "erf_statute_operationalization" not in BY_ID
+
+
+def test_bill_statute_citations_is_ported_to_a_local_story():
+    e = BY_ID["bill_statute_citations"]
+    assert e["kind"] == "local" and e["status"] == "published"
+    assert e["corpora"] == ["oregon-legislature"]
+    assert "leg_bill_statute_citations" not in BY_ID
+    # the corpus's rule: candidates are never described as amendments
+    assert "amend" not in e["title"].lower()
