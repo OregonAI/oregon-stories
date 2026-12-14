@@ -49,3 +49,11 @@ def test_bill_statute_citations_is_ported_to_a_local_story():
     assert e["kind"] == "local" and e["status"] == "published"
     assert e["corpora"] == ["oregon-legislature"]
     assert "leg_bill_statute_citations" not in BY_ID
+
+
+def test_the_two_topic_maps_are_retired_not_indexed():
+    # Owner decision 2026-12-14: the ERF and legislature topic-map pages are deleted
+    # in their own repos, so a card would point at a 404.
+    assert "erf_topic_map" not in BY_ID
+    assert "leg_topic_map" not in BY_ID
+    assert not [e for e in ENTRIES if "topic-map" in e.get("url", "")]
